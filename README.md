@@ -23,7 +23,7 @@ Add to `claude_desktop_config.json`:
   "mcpServers": {
     "readdown": {
       "command": "npx",
-      "args": ["-y", "github:zcag/readdown-mcp"]
+      "args": ["-y", "readdown-mcp"]
     }
   }
 }
@@ -38,7 +38,7 @@ Add to `.cursor/mcp.json`:
   "mcpServers": {
     "readdown": {
       "command": "npx",
-      "args": ["-y", "github:zcag/readdown-mcp"]
+      "args": ["-y", "readdown-mcp"]
     }
   }
 }

@@ -9,6 +9,15 @@
   "version": "1.0.0",
   "packages": [
     {
+      "registryType": "npm",
+      "identifier": "readdown-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": []
+    },
+    {
       "registryType": "oci",
       "identifier": "ghcr.io/zcag/readdown-mcp:1.0.0",
       "transport": {
